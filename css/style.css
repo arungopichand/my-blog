@@ -1,0 +1,9 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+h1, h2 {
+  color: #333;
+}
+.card-title {
+  color: #0077cc;
+}

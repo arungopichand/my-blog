@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Hello World",
+    "date": "2025-09-20",
+    "category": "Life",
+    "excerpt": "✨ My very first blog post. Sharing my thoughts and reflections...",
+    "content": "✨ This is my very first blog post! I’ll share my journey, reflections, and more here."
+  },
+  {
+    "id": 2,
+    "title": "My Journey",
+    "date": "2025-09-21",
+    "category": "Journey",
+    "excerpt": "🌍 From India to the U.S. — this is the story of my path in life and tech.",
+    "content": "🌍 From India to the U.S. — this is the story of my path in life, tech, and growth."
+  }
+]
